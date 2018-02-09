@@ -1,7 +1,9 @@
 # The following are items that are deemed important and needed before release:
 * **CorvOS Start Tool** - Allows for quick setup of CorvOS system after install.
+**Near Completion**
 
 * **CorvOS Scripts** - Collection of scripts that configure base system and student profile.
+**In-Progress**
 
 * **Helpful Documentation** - An easy to follow guide on using CorvOS.
 
